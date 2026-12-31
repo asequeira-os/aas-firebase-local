@@ -10,7 +10,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Git checkout
-        uses: actions/checkout@v1
+        uses: actions/checkout@v7
       - name: Create Pull Request
         run: |
           gh pr create -H ${GITHUB_REF_NAME} -B main \
